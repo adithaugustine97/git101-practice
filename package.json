@@ -1,0 +1,24 @@
+{
+  "name": "git101-practice",
+  "version": "1.0.0",
+  "description": "Practice repository with PostgreSQL setup",
+  "main": "index.js",
+  "scripts": {
+    "db:up": "docker-compose up -d",
+    "db:down": "docker-compose down",
+    "db:logs": "docker-compose logs -f postgres",
+    "db:reset": "docker-compose down -v && docker-compose up -d"
+  },
+  "keywords": [
+    "postgres",
+    "database",
+    "practice"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {}
+}

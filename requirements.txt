@@ -1,0 +1,14 @@
+# PostgreSQL adapter for Python
+psycopg2-binary==2.9.9
+
+# Alternative PostgreSQL driver
+# asyncpg==0.29.0
+
+# Database ORM (optional)
+# SQLAlchemy==2.0.23
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Database migrations (optional)
+# alembic==1.12.1
